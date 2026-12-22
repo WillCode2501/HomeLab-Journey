@@ -25,8 +25,12 @@ This repo documents everything: hardware choices, setup steps, lessons learned, 
 
 | Layer | Technology |
 |---|---|
-| **Hypervisor** | Proxmox VE 9.1 |
+| **Hypervisor** | Proxmox VE 9.3 (upgraded from 9.1) |
 | **Guest OS** | Ubuntu Server 22.04.5 LTS |
+| **File Sharing** | Samba (`\\<HOSTNAME>\<SHARE>`, 128GB) |
+| **Remote Access** | Tailscale (WireGuard mesh VPN) |
+| **Security** | ufw firewall · fail2ban · unattended-upgrades · Proxmox 2FA |
+| **Backups** | Proxmox weekly snapshot backups |
 | **Management** | Proxmox Web UI · SSH |
 | **USB Flashing** | Rufus (Windows) |
 
@@ -39,7 +43,26 @@ If you're following along, go in this order:
 1. [Hardware setup & RAM upgrade](./hardware.md)
 2. [Install Proxmox VE](./proxmox-setup.md)
 3. [Create Ubuntu Server VM](./vm-ubuntu.md)
-4. [Gotchas & lessons learned](./lessons-learned.md)
+4. [Maintenance, updates, backups & 2FA](./maintenance.md)
+5. [Expand the VM disk / file share](./storage-expansion.md)
+6. [Remote access with Tailscale](./remote-access-tailscale.md)
+7. [Harden the Ubuntu server](./server-hardening.md)
+8. [Gotchas & lessons learned](./lessons-learned.md)
+
+---
+
+## 🗺️ Roadmap
+
+- [x] Proxmox install + Ubuntu VM
+- [x] Samba file share
+- [x] Updates, backups, 2FA
+- [x] Remote access (Tailscale)
+- [x] Firewall + fail2ban
+- [ ] SSH key login
+- [ ] Separate backup drive (everything is on one 1TB HDD right now)
+- [ ] Docker + Portainer
+- [ ] Uptime Kuma monitoring
+- [ ] Upgrade Ubuntu 22.04 → 24.04 (before April 2027)
 
 ---
 

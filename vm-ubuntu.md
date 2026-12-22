@@ -11,7 +11,7 @@ How to create and configure an Ubuntu Server 22.04 virtual machine in Proxmox VE
 | VM ID | 100 |
 | Cores | 2 |
 | RAM | 2048 MB (2GB) |
-| Storage | 32GB |
+| Storage | 32GB at install → expanded to 132GB ([how](./storage-expansion.md)) |
 | OS | Ubuntu Server 22.04.5 LTS |
 | SSH | Enabled during install |
 
@@ -151,4 +151,4 @@ sudo systemctl status ssh
 
 ## Next Step
 
-→ Check out [lessons learned](./lessons-learned.md) for errors hit during setup and how they were fixed.
+→ [Keep Proxmox and the VM maintained](./maintenance.md)
